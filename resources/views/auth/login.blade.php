@@ -10,6 +10,6 @@
         <div class="field"><label for="password">Password</label><input id="password" type="password" name="password" required>@error('password')<div class="error">{{ $message }}</div>@enderror</div>
         <button class="btn" type="submit">Sign in</button>
     </form>
-    <div class="demo">Demo accounts (after <code>php artisan db:seed</code>): <code>admin@helpdesk.test</code>, <code>nour@helpdesk.test</code> (agent), <code>mona@customer.test</code> (customer). The password is set by <code>HELPDESK_DEMO_PASSWORD</code>, see the README.</div>
 </div>
+<p class="demo-note">Demo accounts: <code>admin@helpdesk.test</code> (admin), <code>nour@helpdesk.test</code> (agent), <code>mona@customer.test</code> (customer)<br>Password: <code>{{ config('helpdesk.demo_password') }}</code></p>
 @endsection
