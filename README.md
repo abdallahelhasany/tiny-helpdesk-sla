@@ -45,6 +45,8 @@ Demo accounts (password is `HELPDESK_DEMO_PASSWORD`, see `.env.example`): `admin
 php artisan test
 ```
 
+The same suite runs on every push and pull request through GitHub Actions (`.github/workflows/tests.yml`).
+
 Covers business-hour maths (Friday evening, weekends, custom weeks, timezones, midnight windows), both clocks, reopen-resumes, warning and breach firing exactly once, alert routing, internal note visibility, filters, dashboard maths, the policy editor validation and a full ticket lifecycle.
 
 Abdallah Elhasany | عبدالله الحسني
